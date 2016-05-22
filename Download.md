@@ -1,9 +1,9 @@
 ## h815
 
 - minamo-g4-kernel_M_v1.7_20160522_h815.zip
-    - [androidfilehost.com/?fid=24549084345926569](https://www.androidfilehost.com/?fid=24549084345926569)
+    - [https://www.androidfilehost.com/?fid=24549084345926569](https://www.androidfilehost.com/?fid=24549084345926569)
 
 ## h811
 
 - minamo-g4-kernel_M_v1.7_20160522_h811.zip
-    - [androidfilehost.com/?fid=24549084345926570](https://www.androidfilehost.com/?fid=24549084345926570)
+    - [https://www.androidfilehost.com/?fid=24549084345926570](https://www.androidfilehost.com/?fid=24549084345926570)
