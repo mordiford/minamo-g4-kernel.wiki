@@ -19,10 +19,15 @@ cd minamo-g4-kernel
 ```
 
 ```
-make ARCH=arm64 CROSS_COMPILE=../aarch64-linux-android-4.9-kernel/bin/aarch64-linux-android- cyanogenmod_h815_defconfig
+export ARCH=arm64
 ```
-
 ```
-make ARCH=arm64 CROSS_COMPILE=../aarch64-linux-android-4.9-kernel/bin/aarch64-linux-android- -j8
+export CROSS_COMPILE=../aarch64-linux-android-4.9-kernel/bin/aarch64-linux-android-
+```
+```
+make cyanogenmod_h815_defconfig
+```
+```
+make -j8
 ```
 
