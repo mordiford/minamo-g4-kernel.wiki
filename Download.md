@@ -12,6 +12,8 @@
 
 ## Unofficial TWRP (support F2FS)
 
+How to use F2FS on your G4: See [post #2 on XDA Thread](http://forum.xda-developers.com/showpost.php?p=67009565&postcount=2)
+
 ### h815
 
 - twrp-3.0.2-0-h815-f2fs.img
