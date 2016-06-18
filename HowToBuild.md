@@ -31,4 +31,4 @@ make cyanogenmod_h815_defconfig
 make -j8
 ```
 
-you can get `arch/arm64/boot/Image`
+you can get `arch/arm64/boot/Image.gz-dtb`
