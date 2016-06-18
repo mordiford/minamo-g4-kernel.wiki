@@ -3,7 +3,7 @@
 ## Setup Toolchain
 
 ```
-git clone https://bitbucket.org/UBERTC/aarch64-linux-android-4.9-kernel.git
+git clone https://bitbucket.org/DespairFactor/aarch64-linux-android-4.9-kernel.git
 ```
 
 ## Setup Kernel Sourcecode
@@ -31,3 +31,4 @@ make cyanogenmod_h815_defconfig
 make -j8
 ```
 
+you can get `arch/arm64/boot/Image`
