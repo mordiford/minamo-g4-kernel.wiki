@@ -1,4 +1,4 @@
-# minamo-g4-kernel
+# minamo-g4-kernel [OUTDATED][NO UPDATE]
 
 Custom kernel for LG G4 (H815/H811) with CM-13.0 based ROMs!
 
