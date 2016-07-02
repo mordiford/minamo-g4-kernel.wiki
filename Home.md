@@ -1,4 +1,8 @@
-# minamo-g4-kernel [OUTDATED][NO UPDATE]
+# Important notice:
+**This kernel development has already stopped.**  
+All features are imported to https://github.com/genesixx/LlamaSweet-msm8992 , I recommend it.
+
+# minamo-g4-kernel [OUTDATED]
 
 Custom kernel for LG G4 (H815/H811) with CM-13.0 based ROMs!
 
